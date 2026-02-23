@@ -1,0 +1,41 @@
+# Core LLM Framework
+langchain==0.3.7
+langchain-google-genai==2.0.5
+langchain-community==0.3.7
+langchain-chroma==0.1.4
+langgraph==0.2.45
+
+# Google Gemini
+google-generativeai==0.8.3
+
+# Vector Store
+chromadb==0.5.18
+
+# Document Processing
+pypdf==5.1.0
+pdfplumber==0.11.4
+pymupdf==1.24.13
+python-docx==1.1.2
+unstructured==0.16.5
+
+# UI
+gradio==5.6.0
+
+# Search
+google-search-results==2.4.2
+requests==2.32.3
+
+# Observability
+langfuse==2.53.3
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.9.2
+tiktoken==0.8.0
+numpy==1.26.4
+pandas==2.2.3
+tqdm==4.67.1
+
+# API Server (optional)
+fastapi==0.115.4
+uvicorn==0.32.1

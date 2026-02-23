@@ -1,0 +1,1 @@
+"""DocumentsIQ - Contract Intelligence Tool"""
